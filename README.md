@@ -2,6 +2,7 @@
 
 [![Status: In progress](https://img.shields.io/badge/status-in%20progress-orange)](#status)
 [![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-yellow)](#technology-stack)
+[![Target](https://img.shields.io/badge/prep-PL--300%20%7C%20BI%20Internship-2563eb)](#overview)
 
 ## Status
 

@@ -86,4 +86,4 @@ Reconfirm these definitions and their edge cases against the final dataset befor
 
 ## Author
 
-**Əli Məmmədov** — 1st-year IT / Data & BI Analytics student at UNEC.
+**Əli Məmmədov** — 1st-year IT / Information Technology (ENG) student at UNEC.

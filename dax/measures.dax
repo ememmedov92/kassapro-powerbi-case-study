@@ -1,0 +1,75 @@
+// KassaPro | Stage 3B — Measures
+// Skeleton only. Confirm model names, relationships, and Stage 3B requirements before
+// replacing TODOs with DAX. Do not report results until they have been validated.
+
+// Revenue and customers
+// Paid Revenue =
+//     CALCULATE (
+//         SUM ( <payment amount column> ),
+//         <verified successful-payment filter>
+//     )
+//
+// Active Customers =
+//     CALCULATE (
+//         DISTINCTCOUNT ( <customer key column> ),
+//         <verified successful-payment filter>
+//     )
+
+// Plan economics
+// Infrastructure Cost =
+//     <aggregate the verified infrastructure-cost field at its documented grain>
+//
+// Support Cost =
+//     <aggregate handling hours> * <case-specified cost per hour>
+//
+// Gross Margin =
+//     [Paid Revenue] - [Infrastructure Cost] - [Support Cost]
+//
+// Gross Margin % =
+//     DIVIDE ( [Gross Margin], [Paid Revenue] )
+//
+// Customer Acquisition Cost =
+//     <aggregate the verified one-time CAC field at its documented grain>
+
+// Filter-context analysis
+// Revenue Share =
+//     DIVIDE (
+//         [Paid Revenue],
+//         CALCULATE ( [Paid Revenue], ALL ( <dimension column or table> ) )
+//     )
+//
+// Selected Revenue Share =
+//     DIVIDE (
+//         [Paid Revenue],
+//         CALCULATE ( [Paid Revenue], ALLSELECTED ( <dimension column or table> ) )
+//     )
+
+// Support quality
+// Average CSAT =
+//     AVERAGE ( <verified CSAT column> )
+
+// Time-based analysis
+// Revenue MoM =
+//     <compare [Paid Revenue] with its prior-month value using the validated date table>
+//
+// Revenue YoY =
+//     <compare [Paid Revenue] with its prior-year value using the validated date table>
+//
+// Revenue YTD =
+//     <calculate [Paid Revenue] year to date using the validated date table>
+//
+// Monthly Churn =
+//     <calculate churn using the approved customer and monthly activity definitions>
+//
+// Revenue Bridge =
+//     <decompose the change in revenue using approved business categories and periods>
+//
+// Cohort Retention =
+//     <compare active customers by validated signup cohort and reporting period>
+//
+// TODO: Validate date-table marking, active relationships, filter context, and
+// reporting-period behavior before implementing these measures.
+
+// Hypothesis analysis
+// TODO: Add measures and comparisons needed for H1-H4 after validating the source
+// data, model grain, and approved analysis definitions.

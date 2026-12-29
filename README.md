@@ -1,63 +1,89 @@
-# KassaPro — End-to-End Power BI & DAX Case Study
+# KassaPro | Power BI & DAX Case Study
 
-[![Status](https://img.shields.io/badge/status-in%20progress-f59e0b)](#progress)
-[![Tool](https://img.shields.io/badge/Power%20BI-Desktop-f2c811)](#tech-stack)
-[![Target](https://img.shields.io/badge/prep-PL--300%20%7C%20BI%20Internship-2563eb)](#overview)
+[![Status: In progress](https://img.shields.io/badge/status-in%20progress-orange)](#status)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-yellow)](#technology-stack)
 
-End-to-end subscription analytics case study built to practice **Power Query**, **Star Schema modeling**, **DAX**, and **executive hypothesis testing** for Junior Data / BI Analyst internships and **PL-300** readiness.
+## Status
+
+**In progress.** The repository structure and analysis plan are in place. Source data, model implementation, and evidence-based findings remain to be added and validated.
 
 ## Overview
 
-**KassaPro** is a synthetic B2B SaaS / POS & accounting subscription business in Azerbaijan serving SMBs (retail, cafes, pharmacies, clinics) from **Jan 2025 to Nov 2026** (reporting cutoff: **30 Nov 2026**). In March 2026, marketing spend increased alongside a promotional discount campaign. Revenue is growing, yet finance leadership lacks visibility into unit economics, support drag, and true profitability.
+KassaPro is a synthetic B2B SaaS, point-of-sale, and accounting subscription business serving small and medium-sized businesses in Azerbaijan. This case study is designed to practice data quality assessment, Power Query transformations, dimensional modeling, DAX, and evidence-based business analysis.
 
-The goal of this repository is not just building visuals, but **auditing dirty data, documenting modeling trade-offs, and stress-testing leadership claims** before recommending 2027 budget allocations.
+The analysis will examine subscription revenue, customer activity, plan economics, support operations, and a March 2026 discount campaign. Findings and recommendations will be documented only after they have been validated against the source data and Power BI model.
 
-## Hypotheses Under Audit
+## Hypotheses
 
-| ID | Stakeholder | Claim to Validate | Verdict |
-| :--- | :--- | :--- | :--- |
-| **H1** | Marketing | Paid Ads is the strongest channel by volume & revenue; double 2027 budget. | *Pending* |
-| **H2** | Sales | Premium is the most profitable plan; push all acquisition there. | *Pending* |
-| **H3** | Support | Support quality improved in 2026 based on average CSAT. | *Pending* |
-| **H4** | CEO | The March 2026 discount campaign drove record revenue success. | *Pending* |
+All hypotheses are **Pending** until tested against validated data.
+
+| ID | Business question | Status |
+|---|---|---|
+| H1 | Is Paid Ads the strongest acquisition channel by customer volume and revenue, and does the evidence support increasing its 2027 budget? | Pending |
+| H2 | Is the Premium plan the most profitable plan, and does the evidence support prioritizing its acquisition? | Pending |
+| H3 | Did support quality improve in 2026, as measured by comparable customer satisfaction results? | Pending |
+| H4 | Did the March 2026 discount campaign contribute to record revenue, after accounting for discounts and relevant comparison periods? | Pending |
 
 ## Dataset & Business Rules
 
-Four UTF-8 CSV files (`data/`):
+The planned dataset consists of four UTF-8 CSV files in `data/`:
 
-- `Customers.csv` — company profile, city, industry, acquisition channel, signup date, employees, one-time CAC (AZN).
-- `Plans.csv` — tariff tiers, monthly price, per-customer-month infra cost (AZN), seat limits.
-- `Payments.csv` — monthly invoices, active plan, discount %, status (`Paid`, `Failed`, `Refunded`).
-- `Support_Tickets.csv` — ticket lifecycle, category, priority, handling hours, CSAT (1–5).
+| File | Planned contents |
+|---|---|
+| `Customers.csv` | Customer profile, location, industry, acquisition channel, signup date, employee count, and one-time customer acquisition cost (CAC). |
+| `Plans.csv` | Subscription plan tiers, monthly prices, infrastructure costs, and seat limits. |
+| `Payments.csv` | Monthly invoices, customer and plan references, discount, and payment status. |
+| `Support_Tickets.csv` | Ticket lifecycle, category, priority, handling time, and customer satisfaction (CSAT). |
 
-Core definitions:
-- **Revenue:** `Paid` and non-`Refunded` invoices only.
-- **Active customer (monthly):** ≥ 1 successful payment in that month.
-- **Churn:** no successful payments in **Oct–Nov 2026**.
-- **Support cost:** `HandlingHours × 18 AZN`.
-- **Gross margin:** `Revenue - Infra Cost - Support Cost` (CAC evaluated separately).
+These source files have not yet been added. Confirm field names, data types, and all applicable rules against the supplied files before implementing the model or reporting results.
 
-## Tech Stack
+Current analysis definitions from the case specification:
 
-- **Power Query:** profiling, key uniqueness checks, casing/whitespace normalization, data-type & date sanity audits, null handling.
-- **Data Modeling:** Star Schema, dedicated Date table (proper month sorting & time intelligence), grain/relationship decisions, multi-fact analysis strategy.
-- **DAX:** segmentation columns (`SWITCH`/`IF`), `CALCULATE`, `DIVIDE`, filter-context shares (`ALL`/`ALLSELECTED`), MoM/YTD/YoY, monthly churn, revenue bridge, cohort retention.
-- **Power BI Desktop:** 2-page executive + hypothesis report, `fx` conditional formatting, drill-through, custom tooltip.
+- **Revenue:** include successfully paid invoices; exclude failed and refunded invoices.
+- **Active customer (monthly):** a customer with at least one successful payment in that month.
+- **Churn:** no successful payments during October–November 2026.
+- **Support cost:** handling hours multiplied by the specified rate of 18 AZN per hour.
+- **Gross margin:** revenue less infrastructure cost and support cost. Evaluate one-time CAC separately.
+- **Reporting period:** January 2025 through November 2026, with a reporting cutoff of 30 November 2026.
+
+Reconfirm these definitions and their edge cases against the final dataset before treating them as implemented rules.
+
+## Technology Stack
+
+- **Power Query** for profiling, type and date validation, normalization, null handling, and documented cleaning steps.
+- **Power BI data modeling** for a star schema, date dimension, relationship design, and multi-fact analysis.
+- **DAX** for documented calculated columns and measures, including business metrics and time-based analysis.
+- **Power BI Desktop** for the executive and hypothesis-focused report.
 
 ## Repository Structure
 
 ```text
-kassapro-powerbi-case-study/
+.
 ├── README.md
 ├── .gitignore
 ├── data/
-├── docs/
-│   ├── data_quality_log.md
-│   ├── modeling_notes.md
-│   └── hypotheses_summary.md
 ├── dax/
 │   ├── calculated_columns.dax
 │   └── measures.dax
+├── docs/
+│   ├── data_quality_log.md
+│   ├── hypotheses_summary.md
+│   └── modeling_notes.md
 ├── powerbi/
-│   └── KassaPro_Analysis.pbix
 └── screenshots/
+```
+
+## Progress
+
+- [x] Establish the repository structure and analysis plan.
+- [ ] Add and inventory the source CSV files.
+- [ ] Complete and document data quality checks.
+- [ ] Build and document the Power BI data model.
+- [ ] Implement and validate Stage 3A calculated columns.
+- [ ] Implement and validate Stage 3B measures.
+- [ ] Test H1–H4 and document evidence and limitations.
+- [ ] Complete the report and add reviewed screenshots.
+
+## Author
+
+**Əli Məmmədov** — 1st-year IT / Data & BI Analytics student at UNEC.

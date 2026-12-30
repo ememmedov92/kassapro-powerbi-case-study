@@ -1,0 +1,520 @@
+﻿CustomerID,CompanyName,City,Industry,AcquisitionChannel,SignupDate,Employees,AcquisitionCostAZN
+C0001,Kəpəz Aptek 1,Sumqayıt,İstehsal,Paid Ads,7/2/2024,2,287
+C0002,İpək Qida 2,baki ,HoReCa,Referral,7/6/2024,12,65
+C0003,Araz Aptek 3,Sumqayıt,Xidmət,Partner,7/7/2024,3,142
+C0004,Ceyran Servis 4,Lənkəran,Səhiyyə,Referral,7/7/2024,1,63
+C0005,İpək Boutique 5,Bakı,Pərakəndə,Organic,7/9/2024,3,37
+C0006,Nar Kafe 6,Lənkəran,Xidmət,Paid Ads,7/11/2024,41,249
+C0007,Qız Qalası Kafe 7,Gəncə,HoReCa,Referral,7/12/2024,51,53
+C0008,Şirvan Kafe 8,Lənkəran,Səhiyyə,Referral,7/13/2024,2,48
+C0009,Turan Klinika 9,Bakı,HoReCa,Paid Ads,7/15/2024,15,248
+C0010,Ulduz Studio 10,Bakı,HoReCa,Paid Ads,7/15/2024,4,261
+C0011,Nar Qida 11,Gəncə,HoReCa,Partner,7/16/2024,53,110
+C0012,Araz Boutique 12,Bakı,Pərakəndə,Referral,7/17/2024,21,68
+C0013,Nizami Servis 13,Bakı,HoReCa,Paid Ads,7/17/2024,15,277
+C0014,Xəzər Servis 14,Sumqayıt,İstehsal,Referral,7/17/2024,3,63
+C0015,Qobu Klinika 15,Sumqayıt,Pərakəndə,Partner,7/18/2024,25,179
+C0016,Xəzər Studio 16,Gəncə,İstehsal,Organic,7/18/2024,43,25
+C0017,Qobu Tekstil 17,Bakı,Xidmət,Paid Ads,7/22/2024,5,343
+C0018,Zəfər Mebel 18,Bakı,HoReCa,Partner,7/24/2024,1,129
+C0019,Ceyran Auto 19,sumqayıt ,Xidmət,Partner,7/24/2024,10,149
+C0020,İpək Auto 20,sumqayıt ,Pərakəndə,Organic,7/26/2024,1,38
+C0021,Araz Mebel 21,Sumqayıt,Xidmət,Paid Ads,7/26/2024,17,302
+C0022,Nizami Servis 22,Mingəçevir,HoReCa,Partner,7/29/2024,1,92
+C0023,Nizami Market 23,Sumqayıt,HoReCa,Referral,7/30/2024,6,47
+C0024,Nizami Trade 24,Bakı,Xidmət,Referral,7/31/2024,32,47
+C0025,Qız Qalası Qida 25,Bakı,Pərakəndə,Paid Ads,8/3/2024,3,268
+C0026,Zəfər Trade 26,Bakı,Pərakəndə,Paid Ads,8/4/2024,7,259
+C0027,Göygöl Qida 27,Bakı,Pərakəndə,Referral,8/5/2024,4,66
+C0028,Nar Boutique 28,Sumqayıt,Pərakəndə,Organic,8/6/2024,16,44
+C0029,Nar Trade 29,Bakı,HoReCa,Paid Ads,8/7/2024,5,324
+C0030,Günəş Studio 30,Bakı,Pərakəndə,Partner,8/9/2024,19,146
+C0031,Xəzər Servis 31,Bakı,,Paid Ads,8/11/2024,10,260
+C0032,Savalan Tekstil 32,Sumqayıt,Pərakəndə,Referral,8/11/2024,9,48
+C0033,Araz Studio 33,Gəncə,HoReCa,Paid Ads,8/13/2024,2,249
+C0034,Araz Qida 34,Bakı,Səhiyyə,Organic,8/14/2024,1,31
+C0035,Günəş Kafe 35,Sumqayıt,Pərakəndə,Paid Ads,8/15/2024,4,274
+C0036,Babək Auto 36,Sumqayıt,HoReCa,Paid Ads,8/20/2024,16,297
+C0037,Şirvan Studio 37,Gəncə,HoReCa,Paid Ads,8/20/2024,1,232
+C0038,Zəfər Kafe 38,Gəncə,Pərakəndə,Paid Ads,8/20/2024,18,261
+C0039,Kəpəz Boutique 39,Bakı,Səhiyyə,Referral,8/23/2024,5,51
+C0040,Araz Tekstil 40,Sumqayıt,HoReCa,Organic,8/25/2024,2,43
+C0041,Qobu Mebel 41,Gəncə,Pərakəndə,Referral,8/27/2024,5,54
+C0042,Göygöl Kafe 42,Bakı,HoReCa,Paid Ads,8/29/2024,4,229
+C0043,Kəpəz Kafe 43,Sumqayıt,HoReCa,Paid Ads,8/30/2024,3,239
+C0044,Göygöl Qida 44,Şəki,Pərakəndə,Paid Ads,9/2/2024,29,261
+C0045,Araz Klinika 45,Mingəçevir,HoReCa,Referral,9/4/2024,28,80
+C0046,Abşeron Studio 46,gəncə ,İstehsal,Paid Ads,9/5/2024,3,214
+C0047,Zəfər Tekstil 47,Sumqayıt,Xidmət,Organic,9/6/2024,6,47
+C0048,Xəzər Aptek 48,Bakı,İstehsal,Referral,9/7/2024,2,72
+C0049,Savalan Servis 49,Gəncə,Pərakəndə,Paid Ads,9/7/2024,3,309
+C0050,Xəzər Servis 50,Şəki,Xidmət,Paid Ads,9/10/2024,4,257
+C0051,Babək Studio 51,baki ,Pərakəndə,Referral,9/13/2024,17,49
+C0052,Savalan Kafe 52,Gəncə,İstehsal,Paid Ads,9/14/2024,22,181
+C0053,Xəzər Kafe 53,Mingəçevir,HoReCa,Organic,9/14/2024,8,36
+C0054,Nar Servis 54,Bakı,Xidmət,Partner,9/18/2024,1,142
+C0055,Xəzər Tekstil 55,BAKI,Pərakəndə,Paid Ads,9/19/2024,3,170
+C0056,Xəzər Servis 56,Bakı,Xidmət,Referral,9/19/2024,3,61
+C0057,Zəfər Auto 57,Bakı,HoReCa,Partner,9/19/2024,4,127
+C0058,Günəş Boutique 58,Bakı,Pərakəndə,Referral,9/19/2024,15,70
+C0059,Savalan Boutique 59,Lənkəran,Pərakəndə,Referral,9/19/2024,15,62
+C0060,Araz Aptek 60,Gence,Xidmət,Paid Ads,9/20/2024,9,175
+C0061,Nar Klinika 61,Sumqayıt,Pərakəndə,Paid Ads,9/21/2024,1,304
+C0062,Abşeron Boutique 62,Bakı,Səhiyyə,Referral,9/21/2024,13,52
+C0063,Göygöl Trade 63,Sumqayıt,Xidmət,Organic,9/21/2024,1,28
+C0064,Alov Studio 64,Mingəçevir,HoReCa,Referral,9/23/2024,17,56
+C0065,Qız Qalası Studio 65,Bakı,Pərakəndə,Organic,9/24/2024,5,36
+C0066,Qız Qalası Auto 66,Sumqayıt,HoReCa,Referral,9/24/2024,1,60
+C0067,Dəniz Tekstil 67,Bakı,Pərakəndə,Paid Ads,9/25/2024,4,250
+C0068,Qobu Studio 68,Mingəçevir,Pərakəndə,Organic,9/25/2024,31,38
+C0069,Nar Studio 69,Gəncə,HoReCa,Paid Ads,9/25/2024,4,256
+C0070,Şirvan Mebel 70, Bakı,Səhiyyə,Organic,9/26/2024,13,43
+C0071,Şirvan Market 71,Bakı,Pərakəndə,Partner,9/30/2024,3,166
+C0072,Xəzər Boutique 72,Lənkəran,Pərakəndə,Partner,10/1/2024,2,140
+C0073,Göygöl Auto 73,Bakı,,Referral,10/2/2024,58,74
+C0074,Xəzər Kafe 74,Lənkəran,Pərakəndə,Paid Ads,10/3/2024,15,285
+C0075,Xəzər Tekstil 75,Bakı,İstehsal,Organic,10/5/2024,1,37
+C0076,Qobu Market 76,Bakı,Pərakəndə,Paid Ads,10/9/2024,11,255
+C0077,Dəniz Servis 77,Bakı,Pərakəndə,Organic,10/9/2024,24,34
+C0078,Xəzər Trade 78,Sumqayıt,Xidmət,Paid Ads,10/10/2024,42,266
+C0079,Araz Kafe 79,Gəncə,Xidmət,Partner,10/11/2024,1,139
+C0080,Alov Auto 80,Bakı,HoReCa,Organic,10/11/2024,42,54
+C0081,Savalan Trade 81,Bakı,Pərakəndə,Organic,10/11/2024,19,43
+C0082,Savalan Tekstil 82,Bakı,İstehsal,Paid Ads,10/12/2024,6,265
+C0083,Zəfər Boutique 83,Bakı,Səhiyyə,Organic,10/13/2024,5,35
+C0084,Şirvan Mebel 84,Bakı,Xidmət,Organic,10/13/2024,1,38
+C0085,Zəfər Studio 85,Bakı,Pərakəndə,Organic,10/13/2024,4,38
+C0086,İpək Mebel 86,Bakı,İstehsal,Partner,10/14/2024,2,205
+C0087,Kəpəz Klinika 87,Gəncə,HoReCa,Referral,10/19/2024,2,63
+C0088,Savalan Kafe 88,Mingəçevir,Səhiyyə,Partner,10/24/2024,54,155
+C0089,İpək Aptek 89,Şəki,Səhiyyə,Referral,10/25/2024,3,46
+C0090,Günəş Aptek 90,Bakı,Xidmət,Referral,10/25/2024,32,58
+C0091,Savalan Servis 91,Bakı,HoReCa,Paid Ads,10/26/2024,21,319
+C0092,Göygöl Studio 92,Bakı,Pərakəndə,Referral,10/27/2024,44,58
+C0093,Dəniz Mebel 93,Bakı,Xidmət,Partner,10/29/2024,5,143
+C0094,Babək Klinika 94,Bakı,Səhiyyə,Organic,10/29/2024,4,44
+C0095,Savalan Klinika 95,Bakı,HoReCa,Organic,10/31/2024,2,47
+C0096,Ceyran Kafe 96,Sumqayıt,Səhiyyə,Organic,10/31/2024,3,27
+C0097,Ceyran Mebel 97,Bakı,Səhiyyə,Partner,11/1/2024,8,124
+C0098,Nizami Aptek 98,Bakı,Pərakəndə,Referral,11/2/2024,4,58
+C0099,Nar Market 99,Bakı,HoReCa,Partner,11/3/2024,4,138
+C0100,Babək Klinika 100,Sumqayıt,Pərakəndə,Referral,11/3/2024,4,79
+C0101,İpək Qida 101,Lənkəran,Xidmət,Paid Ads,11/4/2024,4,260
+C0102,İpək Kafe 102,Bakı,Pərakəndə,Referral,11/6/2024,10,44
+C0103,Abşeron Qida 103,Bakı,İstehsal,Referral,11/6/2024,4,62
+C0104,Şirvan Auto 104,Mingəçevir,Xidmət,Partner,11/6/2024,6,187
+C0105,Abşeron Market 105,Bakı,Xidmət,Paid Ads,11/7/2024,9,257
+C0106,Alov Servis 106,Bakı,İstehsal,Organic,11/10/2024,6,46
+C0107,Dəniz Klinika 107,Bakı,HoReCa,Paid Ads,11/13/2024,3,310
+C0108,Nizami Market 108,Bakı,,Organic,11/14/2024,5,39
+C0109,Nizami Market 109,Bakı,Pərakəndə,Organic,11/15/2024,59,44
+C0110,Araz Tekstil 110,Bakı,HoReCa,Paid Ads,11/17/2024,1,277
+C0111,Ulduz Mebel 111,Bakı,Xidmət,Partner,11/17/2024,9,153
+C0112,Xəzər Studio 112,Mingəçevir,Xidmət,Paid Ads,11/18/2024,2,258
+C0113,Savalan Auto 113,Bakı,Pərakəndə,Paid Ads,11/18/2024,4,301
+C0113,Savalan Auto 113 ,Bakı,Pərakəndə,Paid Ads,11/18/2024,4,301
+C0114,Günəş Qida 114,Gəncə,Xidmət,Organic,11/19/2024,9,44
+C0115,Alov Tekstil 115,Gəncə,Xidmət,Partner,11/20/2024,16,183
+C0116,Xəzər Tekstil 116,Mingəçevir,HoReCa,Paid Ads,11/21/2024,2,294
+C0117,Alov Aptek 117,Lənkəran,Pərakəndə,Referral,11/21/2024,31,59
+C0118,Kəpəz Boutique 118,Sumqayıt,Səhiyyə,Organic,11/21/2024,2,38
+C0119,Qobu Klinika 119,Sumqayıt,Səhiyyə,Paid Ads,11/21/2024,4,266
+C0120,Göygöl Qida 120,Bakı,Pərakəndə,Referral,11/22/2024,2,42
+C0121,Savalan Market 121,Bakı,HoReCa,Organic,11/22/2024,4,41
+C0122,Ulduz Tekstil 122,BAKI,Pərakəndə,Partner,11/24/2024,7,124
+C0123,Şirvan Trade 123,Sumqayıt,Pərakəndə,Partner,11/24/2024,2,160
+C0124,Abşeron Qida 124,Bakı,,Referral,11/24/2024,5,63
+C0125,Göygöl Servis 125,Bakı,Xidmət,Paid Ads,11/26/2024,14,299
+C0126,Dəniz Market 126,Şəki,Xidmət,Organic,11/26/2024,5,45
+C0127,Şirvan Market 127,Bakı,İstehsal,Organic,11/29/2024,17,48
+C0128,Kəpəz Kafe 128,Gəncə,Pərakəndə,Organic,11/29/2024,51,39
+C0129,Göygöl Servis 129,Lənkəran,Pərakəndə,Partner,11/30/2024,3,168
+C0130,İpək Servis 130,Sumqayit,HoReCa,Referral,12/1/2024,26,74
+C0131,Alov Tekstil 131,Mingəçevir,Pərakəndə,Partner,12/1/2024,4,171
+C0132,Alov Klinika 132,Bakı,Pərakəndə,Paid Ads,12/1/2024,6,266
+C0133,Nizami Tekstil 133,Şəki,Pərakəndə,Organic,12/2/2024,13,27
+C0134,Ceyran Servis 134,Sumqayıt,Pərakəndə,Paid Ads,12/2/2024,9,207
+C0135,Qız Qalası Auto 135,Bakı,Pərakəndə,Paid Ads,12/5/2024,4,174
+C0136,Zəfər Boutique 136,Bakı,HoReCa,Referral,12/5/2024,10,68
+C0137,İpək Boutique 137,Sumqayıt,HoReCa,Organic,12/5/2024,15,39
+C0138,Göygöl Qida 138,Bakı,Xidmət,Referral,12/5/2024,1,66
+C0139,Xəzər Kafe 139,sumqayıt ,HoReCa,Paid Ads,12/11/2024,1,292
+C0140,Nar Servis 140,Bakı,Xidmət,Organic,12/12/2024,5,38
+C0141,Nar Servis 141,Bakı,Pərakəndə,Referral,12/13/2024,4,42
+C0142,Ulduz Auto 142,Sumqayıt,Xidmət,Organic,12/14/2024,11,42
+C0143,İpək Klinika 143,Mingəçevir,HoReCa,Organic,12/17/2024,15,28
+C0144,İpək Auto 144,Sumqayıt,Səhiyyə,Organic,12/18/2024,14,39
+C0145,Qız Qalası Qida 145,Bakı,HoReCa,Paid Ads,12/21/2024,2,242
+C0146,Ulduz Kafe 146,Bakı,Pərakəndə,Paid Ads,12/26/2024,30,257
+C0147,Savalan Mebel 147,Gəncə,İstehsal,Organic,12/26/2024,4,35
+C0148,Qobu Boutique 148,Sumqayıt,HoReCa,Paid Ads,12/27/2024,10,297
+C0149,Ceyran Boutique 149,Bakı,Səhiyyə,Paid Ads,12/28/2024,5,226
+C0150,İpək Mebel 150,Bakı,Pərakəndə,Referral,12/30/2024,5,56
+C0151,Nar Aptek 151,Bakı,Pərakəndə,Paid Ads,1/4/2025,5,262
+C0152,Qız Qalası Boutique 152,Bakı,Xidmət,Paid Ads,1/12/2025,4,283
+C0153,Göygöl Market 153,Bakı,İstehsal,Organic,1/12/2025,3,33
+C0154,Alov Studio 154,Bakı,Pərakəndə,Organic,1/14/2025,10,35
+C0155,Nizami Servis 155,Bakı,HoReCa,Referral,1/16/2025,1,74
+C0156,Zəfər Tekstil 156,Gəncə,HoReCa,Referral,1/18/2025,3,65
+C0157,Göygöl Trade 157,baki ,Xidmət,Partner,1/18/2025,6,119
+C0158,Şirvan Qida 158,Bakı,HoReCa,Referral,1/22/2025,12,52
+C0159,Qobu Trade 159,Bakı,HoReCa,Referral,1/27/2025,11,69
+C0160,Dəniz Kafe 160,Sumqayıt,Pərakəndə,Referral,2/1/2025,9,55
+C0161,Nar Tekstil 161,Bakı,HoReCa,Organic,2/3/2025,5,36
+C0162,Alov Klinika 162,Sumqayıt,HoReCa,Organic,2/3/2025,16,36
+C0163,Qobu Klinika 163,Baku,,Organic,2/5/2025,7,44
+C0164,Xəzər Tekstil 164,Gəncə,Səhiyyə,Organic,2/10/2025,2,42
+C0165,Araz Market 165,Bakı,Xidmət,Referral,2/11/2025,1,59
+C0166,Savalan Tekstil 166,Bakı,İstehsal,Organic,2/13/2025,6,40
+C0167,İpək Qida 167,Bakı,HoReCa,Referral,2/14/2025,12,63
+C0168,Dəniz Auto 168,Lənkəran,Pərakəndə,Partner,2/19/2025,18,170
+C0169,Şirvan Servis 169,Gəncə,Səhiyyə,Referral,2/20/2025,8,79
+C0170,Günəş Aptek 170,Bakı,Xidmət,Organic,2/20/2025,1,42
+C0171,Qız Qalası Aptek 171,Sumqayıt,Pərakəndə,Organic,2/21/2025,10,35
+C0172,Zəfər Aptek 172,gəncə ,Pərakəndə,Referral,2/25/2025,14,74
+C0173,Ulduz Qida 173,Gəncə,HoReCa,Partner,2/26/2025,27,143
+C0174,Ceyran Kafe 174,Bakı,Pərakəndə,Referral,3/3/2025,5,71
+C0175,Xəzər Auto 175,Bakı,Xidmət,Organic,3/4/2025,18,46
+C0176,Ulduz Tekstil 176,Sumqayıt,Pərakəndə,Referral,3/5/2025,17,50
+C0177,Babək Qida 177,Gəncə,HoReCa,Organic,3/5/2025,4,34
+C0178,Qobu Mebel 178,baki ,HoReCa,Organic,3/7/2025,1,43
+C0179,Dəniz Market 179,Sumqayıt,Xidmət,Paid Ads,3/9/2025,1,332
+C0180,Qobu Servis 180,Bakı,Pərakəndə,Referral,3/10/2025,10,81
+C0181,Araz Servis 181,Sumqayıt,HoReCa,Paid Ads,3/10/2025,9,299
+C0182,Ulduz Studio 182,Bakı,HoReCa,Paid Ads,3/11/2025,1,310
+C0183,Alov Servis 183,Bakı,İstehsal,Organic,3/17/2025,58,47
+C0184,Ulduz Tekstil 184,BAKI,İstehsal,Paid Ads,3/18/2025,4,271
+C0185,Ulduz Kafe 185,Gəncə,Pərakəndə,Paid Ads,3/19/2025,13,222
+C0185,Ulduz Kafe 185 ,Gəncə,Pərakəndə,Paid Ads,3/19/2025,13,222
+C0186,Şirvan Studio 186,baki ,Xidmət,Partner,3/26/2025,3,166
+C0187,Alov Boutique 187,Bakı,HoReCa,Paid Ads,4/3/2025,1,284
+C0188,Abşeron Trade 188,Lənkəran,HoReCa,Paid Ads,4/3/2025,8,294
+C0189,Günəş Auto 189,Gəncə,Pərakəndə,Paid Ads,4/8/2025,11,156
+C0190,Nizami Servis 190,Bakı,Pərakəndə,Referral,4/8/2025,5,61
+C0191,Şirvan Tekstil 191,Lənkəran,İstehsal,Organic,4/8/2025,3,42
+C0192,Dəniz Qida 192,Bakı,HoReCa,Paid Ads,4/13/2025,3,220
+C0193,İpək Boutique 193,Bakı,HoReCa,Referral,4/13/2025,3,72
+C0194,Araz Kafe 194,Bakı,Pərakəndə,Paid Ads,4/20/2025,15,245
+C0195,Göygöl Studio 195,Gəncə,Səhiyyə,Organic,4/20/2025,13,38
+C0196,Babək Auto 196,Bakı,Pərakəndə,Referral,4/21/2025,5,55
+C0197,Savalan Tekstil 197,Baku,Pərakəndə,Paid Ads,4/22/2025,5,164
+C0198,Ceyran Kafe 198,baki ,Pərakəndə,Organic,4/22/2025,2,34
+C0199,Babək Market 199,Bakı,Xidmət,Organic,4/27/2025,6,32
+C0200,Babək Boutique 200,Bakı,,Paid Ads,5/1/2025,1,273
+C0201,Alov Servis 201,Sumqayıt,İstehsal,Paid Ads,5/5/2025,5,251
+C0202,Zəfər Market 202,Sumqayıt,,Organic,5/9/2025,14,38
+C0203,Turan Auto 203,Bakı,HoReCa,Paid Ads,5/13/2025,4,190
+C0204,Babək Market 204,Bakı,HoReCa,Paid Ads,5/15/2025,12,312
+C0205,Göygöl Tekstil 205,Şəki,,Paid Ads,5/16/2025,4,181
+C0206,Nizami Trade 206,Mingəçevir,Xidmət,Referral,5/20/2025,39,70
+C0207,Xəzər Market 207,Bakı,HoReCa,Organic,5/22/2025,12,57
+C0208,Ceyran Aptek 208,Lənkəran,HoReCa,Referral,5/24/2025,1,31
+C0209,Babək Servis 209,Sumqayıt,Pərakəndə,Organic,5/25/2025,2,40
+C0210,Xəzər Trade 210, Bakı,Xidmət,Paid Ads,6/2/2025,9,248
+C0211,Zəfər Servis 211,Sumqayıt,Pərakəndə,Referral,6/3/2025,2,51
+C0212,İpək Mebel 212,Bakı,Səhiyyə,Paid Ads,6/3/2025,2,235
+C0213,Günəş Auto 213,Sumqayıt,Pərakəndə,Partner,6/4/2025,3,94
+C0214,Abşeron Auto 214,Bakı,Səhiyyə,Partner,6/9/2025,5,119
+C0215,Ceyran Studio 215,Bakı,Pərakəndə,Partner,6/12/2025,9,153
+C0216,Kəpəz Klinika 216,Bakı,Pərakəndə,Organic,6/16/2025,59,45
+C0217,Nar Market 217,Gəncə,,Referral,6/17/2025,48,69
+C0218,Nar Tekstil 218,Gəncə,Pərakəndə,Paid Ads,6/17/2025,3,286
+C0219,Şirvan Auto 219,Bakı,Pərakəndə,Referral,6/18/2025,2,59
+C0220,Araz Boutique 220,Bakı,Pərakəndə,Organic,6/21/2025,44,43
+C0221,Şirvan Kafe 221,Bakı,Səhiyyə,Paid Ads,6/21/2025,13,206
+C0222,Kəpəz Klinika 222,Bakı,Pərakəndə,Referral,6/22/2025,2,59
+C0223,Kəpəz Kafe 223,gəncə ,HoReCa,Partner,7/3/2025,2,147
+C0224,Turan Qida 224,BAKI,Səhiyyə,Paid Ads,7/4/2025,27,258
+C0225,Günəş Boutique 225,Bakı,Pərakəndə,Referral,7/5/2025,31,65
+C0226,Xəzər Boutique 226,Lənkəran,Xidmət,Referral,7/5/2025,4,63
+C0227,Qız Qalası Auto 227,Sumqayıt,HoReCa,Referral,7/9/2025,4,71
+C0228,İpək Qida 228,Sumqayıt,İstehsal,Paid Ads,7/16/2025,11,228
+C0229,Qobu Boutique 229,Sumqayıt,Xidmət,Paid Ads,7/18/2025,35,336
+C0230,Kəpəz Studio 230,baki ,Pərakəndə,Organic,7/19/2025,53,32
+C0231,Ulduz Klinika 231,Lənkəran,Pərakəndə,Partner,7/22/2025,11,149
+C0232,Ceyran Klinika 232,Bakı,Pərakəndə,Paid Ads,7/25/2025,7,179
+C0233,Alov Trade 233,Sumqayıt,Pərakəndə,Paid Ads,7/27/2025,5,169
+C0234,İpək Mebel 234,Bakı,Xidmət,Referral,8/1/2025,28,53
+C0235,Qız Qalası Qida 235,Bakı,HoReCa,Referral,8/5/2025,9,41
+C0236,Babək Studio 236,Lənkəran,İstehsal,Paid Ads,8/8/2025,15,243
+C0237,Babək Klinika 237,Bakı,Pərakəndə,Partner,8/12/2025,5,131
+C0238,Göygöl Auto 238,Lənkəran,HoReCa,Partner,8/13/2025,4,178
+C0239,Günəş Trade 239,Şəki,Pərakəndə,Paid Ads,8/14/2025,33,279
+C0240,Şirvan Boutique 240,Gəncə,HoReCa,Partner,8/16/2025,4,122
+C0241,İpək Trade 241,Bakı,Xidmət,Organic,8/22/2025,2,48
+C0242,Araz Servis 242,Bakı,Pərakəndə,Partner,8/26/2025,9,150
+C0243,Babək Kafe 243,Bakı,HoReCa,Organic,9/5/2025,49,45
+C0244,Turan Klinika 244,Bakı,Xidmət,Paid Ads,9/12/2025,12,388
+C0245,Ulduz Boutique 245,baki ,Xidmət,Referral,9/14/2025,10,44
+C0246,Abşeron Boutique 246,Bakı,Pərakəndə,Referral,9/19/2025,25,57
+C0247,Qobu Studio 247,Mingəçevir,İstehsal,Partner,9/26/2025,21,156
+C0248,Alov Mebel 248,Bakı,Pərakəndə,Organic,10/1/2025,4,41
+C0249,Zəfər Studio 249,Bakı,Pərakəndə,Organic,10/8/2025,8,35
+C0250,Turan Mebel 250,Bakı,HoReCa,Organic,10/9/2025,6,36
+C0251,Xəzər Qida 251,Şəki,HoReCa,Referral,10/10/2025,5,60
+C0252,Babək Aptek 252,Bakı,Pərakəndə,Paid Ads,10/12/2025,1,247
+C0253,Alov Studio 253,Sumqayıt,Pərakəndə,Referral,10/15/2025,3,59
+C0254,Araz Trade 254,Sumqayıt,İstehsal,Organic,10/15/2025,9,42
+C0255,Savalan Aptek 255,Mingəçevir,HoReCa,Organic,10/16/2025,49,40
+C0255,Savalan Aptek 255 ,Mingəçevir,HoReCa,Organic,10/16/2025,49,40
+C0256,Turan Tekstil 256,BAKI,İstehsal,Partner,10/23/2025,47,176
+C0257,Nar Qida 257,Şəki,Səhiyyə,Organic,10/23/2025,11,34
+C0258,Abşeron Boutique 258,Sumqayıt,Pərakəndə,Organic,10/26/2025,39,47
+C0259,Zəfər Servis 259,Bakı,Xidmət,Partner,11/3/2025,17,151
+C0260,Abşeron Tekstil 260,Bakı,Pərakəndə,Paid Ads,11/3/2025,14,196
+C0261,Dəniz Boutique 261,Sumqayıt,Pərakəndə,Organic,11/4/2025,11,47
+C0262,Ulduz Market 262,Bakı,Xidmət,Organic,11/7/2025,4,24
+C0263,Babək Boutique 263,Bakı,HoReCa,Organic,11/8/2025,12,29
+C0264,Xəzər Klinika 264,Sumqayıt,Səhiyyə,Referral,11/9/2025,2,61
+C0265,İpək Auto 265,Lənkəran,Pərakəndə,Organic,11/9/2025,44,35
+C0266,Turan Market 266,Sumqayıt,Pərakəndə,Organic,11/9/2025,4,36
+C0267,Qız Qalası Boutique 267,Bakı,Pərakəndə,Paid Ads,11/15/2025,43,327
+C0268,Nar Aptek 268,Sumqayıt,HoReCa,Partner,11/18/2025,2,159
+C0269,Günəş Servis 269,Gence,HoReCa,Organic,11/18/2025,16,27
+C0270,Qobu Qida 270,Lənkəran,HoReCa,Paid Ads,11/19/2025,8,309
+C0271,Nar Servis 271,Bakı,Pərakəndə,Organic,11/20/2025,30,37
+C0271,Nar Servis 271 ,Bakı,Pərakəndə,Organic,11/20/2025,30,37
+C0272,Babək Aptek 272,Bakı,,Organic,11/20/2025,12,51
+C0273,Nizami Mebel 273,baki ,,Referral,11/21/2025,11,42
+C0274,Abşeron Kafe 274,Mingəçevir,Pərakəndə,Organic,11/26/2025,2,35
+C0275,Nar Aptek 275,Gəncə,HoReCa,Referral,12/2/2025,13,56
+C0276,Göygöl Market 276,Bakı,Xidmət,Referral,12/4/2025,58,45
+C0277,Nizami Mebel 277,Gəncə,HoReCa,Partner,12/6/2025,14,160
+C0278,Nizami Aptek 278,baki ,Xidmət,Referral,12/7/2025,2,53
+C0279,Dəniz Servis 279,Gəncə,Pərakəndə,Paid Ads,12/8/2025,1,297
+C0280,İpək Trade 280,Bakı,HoReCa,Referral,12/9/2025,3,58
+C0281,Xəzər Kafe 281,baki ,İstehsal,Partner,12/9/2025,1,156
+C0282,Abşeron Boutique 282,Gence,Pərakəndə,Partner,12/11/2025,13,106
+C0283,Dəniz Trade 283,Mingəçevir,İstehsal,Paid Ads,12/13/2025,5,219
+C0284,Abşeron Boutique 284,Şəki,Xidmət,Referral,12/15/2025,1,70
+C0285,Qobu Market 285, Bakı,Səhiyyə,Paid Ads,12/15/2025,1,233
+C0286,Günəş Boutique 286,Bakı,HoReCa,Paid Ads,12/17/2025,4,256
+C0287,Nizami Auto 287,Bakı,HoReCa,Paid Ads,12/18/2025,4,256
+C0288,Şirvan Klinika 288,Bakı,İstehsal,Organic,12/22/2025,3,43
+C0289,Savalan Market 289,Gence,Xidmət,Referral,12/23/2025,58,55
+C0290,Nar Servis 290,Bakı,Pərakəndə,Referral,12/26/2025,1,46
+C0291,Qobu Kafe 291,Bakı,İstehsal,Paid Ads,12/27/2025,3,326
+C0292,Qobu Studio 292,Bakı,İstehsal,Organic,1/5/2026,51,41
+C0293,Dəniz Servis 293,Bakı,Xidmət,Partner,1/9/2026,13,190
+C0294,Turan Studio 294,Gəncə,HoReCa,Paid Ads,1/12/2026,5,231
+C0295,Xəzər Market 295,Bakı,Səhiyyə,Paid Ads,1/14/2026,3,271
+C0296,Ceyran Qida 296,Sumqayıt,,Organic,1/25/2026,17,48
+C0297,Xəzər Klinika 297,Bakı,Xidmət,Referral,1/27/2026,1,65
+C0297,Xəzər Klinika 297 ,Bakı,Xidmət,Referral,1/27/2026,1,65
+C0298,Turan Tekstil 298, Bakı,Pərakəndə,Paid Ads,1/27/2026,45,255
+C0299,Göygöl Mebel 299,Lənkəran,Səhiyyə,Referral,2/1/2026,15,61
+C0300,Kəpəz Qida 300,Bakı,HoReCa,Paid Ads,2/1/2026,6,248
+C0301,Alov Servis 301,Bakı,HoReCa,Partner,2/3/2026,16,139
+C0302,Şirvan Aptek 302,Mingəçevir,Pərakəndə,Paid Ads,2/8/2026,2,190
+C0303,Alov Trade 303,Bakı,Xidmət,Referral,2/9/2026,3,56
+C0304,Savalan Trade 304,Bakı,Xidmət,Paid Ads,2/10/2026,12,282
+C0305,Alov Kafe 305,Bakı,Xidmət,Paid Ads,2/11/2026,11,344
+C0306,Abşeron Mebel 306,Şəki,İstehsal,Paid Ads,2/11/2026,10,273
+C0307,Xəzər Kafe 307,Sumqayıt,Pərakəndə,Organic,2/12/2026,4,39
+C0308,Ceyran Market 308,Bakı,İstehsal,Paid Ads,2/13/2026,5,211
+C0309,Kəpəz Trade 309,Gəncə,HoReCa,Organic,2/18/2026,16,38
+C0310,Ulduz Auto 310,Sumqayıt,Xidmət,Organic,2/20/2026,12,50
+C0311,Şirvan Auto 311,Şəki,Pərakəndə,Partner,2/21/2026,10,122
+C0312,Ulduz Servis 312,Bakı,İstehsal,Paid Ads,2/21/2026,1,207
+C0313,Araz Market 313,Bakı,Pərakəndə,Partner,2/24/2026,2,145
+C0314,Şirvan Boutique 314,Bakı,Pərakəndə,Partner,2/26/2026,2,142
+C0315,Savalan Trade 315,Bakı,Pərakəndə,Paid Ads,3/2/2026,2,253
+C0316,Göygöl Aptek 316,Bakı,Pərakəndə,Referral,3/2/2026,2,64
+C0317,Ulduz Boutique 317,Gəncə,Xidmət,Referral,3/5/2026,2,67
+C0318,Qobu Studio 318,Sumqayıt,Pərakəndə,Referral,3/5/2026,1,37
+C0319,Şirvan Klinika 319,Sumqayıt,HoReCa,Paid Ads,3/6/2026,4,280
+C0320,Alov Mebel 320,Baku,HoReCa,Paid Ads,3/8/2026,17,269
+C0321,Turan Tekstil 321,Gəncə,HoReCa,Referral,3/9/2026,29,74
+C0322,Qobu Trade 322,Bakı,Pərakəndə,Organic,3/9/2026,3,38
+C0323,Xəzər Klinika 323,Bakı,HoReCa,Paid Ads,3/10/2026,14,238
+C0324,Nizami Qida 324,Mingəçevir,Pərakəndə,Paid Ads,3/12/2026,16,208
+C0325,İpək Qida 325,sumqayıt ,HoReCa,Paid Ads,3/14/2026,4,233
+C0326,Araz Auto 326,Sumqayit,HoReCa,Paid Ads,3/14/2026,17,228
+C0327,Qız Qalası Aptek 327,Bakı,Xidmət,Paid Ads,3/17/2026,23,296
+C0328,Xəzər Market 328,Bakı,Pərakəndə,Paid Ads,3/20/2026,15,291
+C0329,Abşeron Trade 329,Bakı,Xidmət,Paid Ads,3/21/2026,1,289
+C0330,Şirvan Mebel 330,Lənkəran,İstehsal,Referral,3/21/2026,1,65
+C0331,Abşeron Klinika 331,Bakı,HoReCa,Referral,3/23/2026,51,56
+C0332,Ulduz Market 332,Bakı,Səhiyyə,Referral,3/24/2026,12,51
+C0333,Günəş Mebel 333,Bakı,Xidmət,Paid Ads,3/25/2026,5,239
+C0334,Dəniz Auto 334,Bakı,Xidmət,Partner,3/27/2026,10,152
+C0335,Abşeron Qida 335,Bakı,HoReCa,Organic,3/27/2026,18,49
+C0336,Nizami Studio 336,Bakı,HoReCa,Paid Ads,4/1/2026,1,273
+C0337,Ceyran Studio 337,Bakı,Xidmət,Partner,4/3/2026,4,132
+C0338,Turan Klinika 338,Sumqayıt,Pərakəndə,Organic,4/4/2026,3,54
+C0339,Zəfər Trade 339, Bakı,Pərakəndə,Partner,4/4/2026,6,124
+C0340,Nar Tekstil 340,Bakı,İstehsal,Referral,4/6/2026,50,55
+C0341,Qobu Studio 341,Sumqayıt,Pərakəndə,Referral,4/9/2026,5,64
+C0342,Dəniz Klinika 342,Bakı,İstehsal,Paid Ads,4/12/2026,18,254
+C0343,Zəfər Kafe 343,Şəki,Pərakəndə,Paid Ads,4/14/2026,2,239
+C0344,Alov Aptek 344,Mingəçevir,Pərakəndə,Paid Ads,4/16/2026,5,300
+C0345,Qobu Tekstil 345,Bakı,Pərakəndə,Organic,4/19/2026,15,40
+C0346,Göygöl Studio 346,Bakı,HoReCa,Paid Ads,4/20/2026,3,279
+C0347,Babək Mebel 347,Mingəçevir,HoReCa,Paid Ads,4/20/2026,8,235
+C0348,Babək Auto 348,Sumqayıt,Xidmət,Paid Ads,4/21/2026,11,325
+C0349,Babək Studio 349,Gəncə,Səhiyyə,Paid Ads,4/22/2026,5,280
+C0350,Babək Servis 350,Bakı,Pərakəndə,Paid Ads,4/23/2026,42,278
+C0351,Qobu Boutique 351,Şəki,Xidmət,Paid Ads,4/24/2026,14,242
+C0352,Qobu Tekstil 352,Bakı,Pərakəndə,Paid Ads,4/26/2026,5,340
+C0353,Qobu Auto 353,Lənkəran,Pərakəndə,Paid Ads,4/27/2026,36,231
+C0354,İpək Market 354,Bakı,Səhiyyə,Partner,5/1/2026,4,134
+C0355,Savalan Boutique 355,Bakı,Xidmət,Organic,5/3/2026,22,38
+C0356,Dəniz Mebel 356,Bakı,Pərakəndə,Paid Ads,5/4/2026,17,234
+C0357,Zəfər Mebel 357,Gəncə,Pərakəndə,Paid Ads,5/4/2026,1,255
+C0358,Araz Aptek 358,Sumqayıt,Pərakəndə,Referral,5/4/2026,15,56
+C0359,Qobu Aptek 359,Bakı,HoReCa,Paid Ads,5/5/2026,58,161
+C0360,Savalan Tekstil 360,Sumqayıt,Pərakəndə,Organic,5/8/2026,1,35
+C0361,Ceyran Studio 361,Bakı,HoReCa,Referral,5/9/2026,13,59
+C0362,Ulduz Servis 362,Bakı,İstehsal,Paid Ads,5/12/2026,16,181
+C0363,Alov Trade 363,Sumqayıt,Pərakəndə,Referral,5/14/2026,1,69
+C0364,Nar Mebel 364,Bakı,İstehsal,Paid Ads,5/14/2026,13,317
+C0365,Alov Servis 365,Bakı,Səhiyyə,Paid Ads,5/14/2026,24,274
+C0366,Zəfər Tekstil 366,Gəncə,Səhiyyə,Organic,5/15/2026,1,31
+C0367,Ceyran Kafe 367,Lənkəran,HoReCa,Paid Ads,5/15/2026,4,216
+C0368,Turan Klinika 368,Gəncə,HoReCa,Organic,5/17/2026,7,38
+C0369,Şirvan Aptek 369,Sumqayıt,Pərakəndə,Referral,5/18/2026,1,54
+C0370,Şirvan Boutique 370,Sumqayıt,Pərakəndə,Paid Ads,5/18/2026,42,324
+C0371,Göygöl Tekstil 371,Sumqayit,Xidmət,Referral,5/20/2026,5,51
+C0372,Qobu Servis 372,Bakı,,Partner,5/21/2026,5,103
+C0373,Ulduz Tekstil 373,Bakı,HoReCa,Partner,5/23/2026,5,117
+C0374,Nar Trade 374,Şəki,Səhiyyə,Paid Ads,5/25/2026,35,234
+C0375,Savalan Studio 375,Gence,HoReCa,Paid Ads,5/26/2026,3,329
+C0376,Turan Trade 376,Bakı,Pərakəndə,Partner,5/26/2026,10,195
+C0377,Şirvan Tekstil 377,Gəncə,Pərakəndə,Partner,6/1/2026,14,118
+C0378,Babək Auto 378,Mingəçevir,,Paid Ads,6/3/2026,6,244
+C0379,Nar Aptek 379,Gəncə,Pərakəndə,Paid Ads,6/4/2026,11,244
+C0380,Şirvan Klinika 380,Mingəçevir,Pərakəndə,Paid Ads,6/4/2026,29,253
+C0381,Araz Aptek 381, Bakı,HoReCa,Paid Ads,6/7/2026,12,261
+C0382,Dəniz Klinika 382,Sumqayıt,Pərakəndə,Paid Ads,6/7/2026,14,317
+C0383,Kəpəz Servis 383,Bakı,,Partner,6/8/2026,1,169
+C0384,Qız Qalası Kafe 384,Bakı,HoReCa,Partner,6/8/2026,38,190
+C0385,Göygöl Qida 385,Bakı,Səhiyyə,Paid Ads,6/8/2026,1,274
+C0386,Turan Boutique 386,Bakı,Pərakəndə,Referral,6/10/2026,8,62
+C0387,İpək Tekstil 387,Gəncə,İstehsal,Paid Ads,6/11/2026,47,229
+C0388,Göygöl Mebel 388,Bakı,Xidmət,Referral,6/12/2026,4,82
+C0389,Araz Klinika 389,Bakı,Pərakəndə,Organic,6/12/2026,40,32
+C0390,Dəniz Mebel 390,Sumqayıt,Xidmət,Referral,6/12/2026,4,76
+C0391,Ceyran Boutique 391,Bakı,Pərakəndə,Paid Ads,6/13/2026,4,256
+C0392,Xəzər Mebel 392,sumqayıt ,Pərakəndə,Paid Ads,6/13/2026,57,296
+C0393,Günəş Market 393,Bakı,Pərakəndə,Organic,6/13/2026,5,51
+C0394,Göygöl Market 394,Bakı,Pərakəndə,Paid Ads,6/15/2026,8,208
+C0395,Günəş Studio 395,Bakı,Xidmət,Referral,6/17/2026,8,69
+C0395,Günəş Studio 395 ,Bakı,Xidmət,Referral,6/17/2026,8,69
+C0396,Zəfər Tekstil 396,Gence,HoReCa,Paid Ads,6/17/2026,5,208
+C0397,Zəfər Boutique 397,Şəki,Xidmət,Paid Ads,6/18/2026,2,280
+C0398,İpək Trade 398,Bakı,,Partner,6/18/2026,12,135
+C0399,Günəş Tekstil 399,Baku,HoReCa,Paid Ads,6/18/2026,14,199
+C0400,Abşeron Studio 400,baki ,,Paid Ads,6/21/2026,10,307
+C0401,Şirvan Klinika 401,Baku,Pərakəndə,Paid Ads,6/21/2026,13,314
+C0402,Günəş Klinika 402,Sumqayıt,Səhiyyə,Organic,6/22/2026,1,39
+C0403,Ulduz Studio 403,Sumqayıt,Pərakəndə,Organic,6/22/2026,18,35
+C0404,Zəfər Boutique 404,Bakı,Pərakəndə,Referral,6/23/2026,15,62
+C0405,Zəfər Klinika 405,Gəncə,Səhiyyə,Partner,6/23/2026,17,168
+C0406,Qobu Tekstil 406,Sumqayıt,Pərakəndə,Paid Ads,6/24/2026,10,293
+C0407,Savalan Aptek 407,Mingəçevir,Pərakəndə,Organic,6/24/2026,5,38
+C0408,Abşeron Mebel 408,Şəki,Pərakəndə,Paid Ads,6/26/2026,13,306
+C0409,Kəpəz Mebel 409,BAKI,Pərakəndə,Paid Ads,6/26/2026,31,300
+C0410,Şirvan Market 410,Bakı,Səhiyyə,Paid Ads,6/26/2026,14,283
+C0411,Kəpəz Boutique 411,Bakı,Pərakəndə,Referral,7/2/2026,5,48
+C0412,Babək Trade 412,Bakı,Səhiyyə,Paid Ads,7/3/2026,5,200
+C0413,Ulduz Auto 413, Bakı,İstehsal,Referral,7/4/2026,14,57
+C0414,Turan Market 414,Mingəçevir,Pərakəndə,Organic,7/4/2026,3,49
+C0415,Araz Mebel 415,Bakı,Xidmət,Paid Ads,7/6/2026,5,205
+C0416,Nizami Tekstil 416,Sumqayıt,HoReCa,Partner,7/9/2026,4,173
+C0417,Abşeron Klinika 417,Gəncə,Pərakəndə,Paid Ads,7/9/2026,15,236
+C0418,Göygöl Qida 418,Bakı,İstehsal,Paid Ads,7/10/2026,31,257
+C0419,Araz Trade 419,Bakı,Pərakəndə,Paid Ads,7/13/2026,1,235
+C0420,Şirvan Trade 420,Sumqayıt,HoReCa,Organic,7/17/2026,1,43
+C0421,Araz Auto 421,sumqayıt ,Xidmət,Paid Ads,7/17/2026,4,135
+C0422,Nar Mebel 422,Bakı,İstehsal,Partner,7/21/2026,1,175
+C0423,Nizami Qida 423,Bakı,Xidmət,Paid Ads,7/23/2026,1,200
+C0424,Babək Aptek 424,Bakı,Pərakəndə,Organic,7/23/2026,7,38
+C0425,Abşeron Market 425,Bakı,Pərakəndə,Organic,7/23/2026,11,45
+C0426,Qobu Kafe 426,Sumqayıt,Pərakəndə,Referral,7/24/2026,14,49
+C0427,Babək Auto 427,Şəki,Xidmət,Organic,7/25/2026,27,45
+C0428,Ceyran Aptek 428,Bakı,Pərakəndə,Partner,7/25/2026,17,118
+C0429,Dəniz Klinika 429,Mingəçevir,Səhiyyə,Paid Ads,7/25/2026,14,288
+C0430,Ceyran Kafe 430,Lənkəran,Səhiyyə,Referral,7/26/2026,5,60
+C0431,Dəniz Klinika 431,Bakı,Xidmət,Paid Ads,7/27/2026,14,296
+C0432,Şirvan Market 432,Bakı,HoReCa,Partner,8/1/2026,16,172
+C0433,Babək Servis 433,BAKI,Xidmət,Referral,8/2/2026,37,50
+C0434,Araz Market 434,Bakı,Xidmət,Partner,8/2/2026,16,137
+C0435,Günəş Aptek 435,Sumqayit,Pərakəndə,Paid Ads,8/4/2026,12,328
+C0436,Savalan Trade 436,Mingəçevir,Pərakəndə,Paid Ads,8/5/2026,9,327
+C0437,Günəş Trade 437,Bakı,HoReCa,Referral,8/5/2026,3,57
+C0438,Zəfər Tekstil 438,Mingəçevir,Xidmət,Organic,8/6/2026,4,32
+C0439,Alov Servis 439,Bakı,HoReCa,Paid Ads,8/9/2026,4,302
+C0440,Araz Aptek 440,BAKI,HoReCa,Paid Ads,8/11/2026,12,280
+C0441,Xəzər Klinika 441,Bakı,Pərakəndə,Paid Ads,8/12/2026,4,245
+C0442,Xəzər Tekstil 442,Mingəçevir,,Organic,8/13/2026,2,40
+C0443,Savalan Auto 443,Bakı,HoReCa,Paid Ads,8/14/2026,14,309
+C0444,Şirvan Klinika 444,Baku,Səhiyyə,Referral,8/14/2026,5,57
+C0445,Savalan Trade 445,Bakı,HoReCa,Paid Ads,8/15/2026,2,254
+C0446,Zəfər Studio 446,Bakı,Xidmət,Paid Ads,8/16/2026,53,195
+C0447,Dəniz Servis 447,Sumqayıt,İstehsal,Paid Ads,8/19/2026,15,322
+C0448,Qız Qalası Auto 448,Bakı,HoReCa,Paid Ads,8/20/2026,12,241
+C0449,Şirvan Trade 449,Bakı,Pərakəndə,Referral,8/20/2026,27,64
+C0450,Turan Market 450,Sumqayıt,İstehsal,Paid Ads,8/22/2026,5,224
+C0451,Nar Trade 451,Bakı,HoReCa,Paid Ads,8/23/2026,51,271
+C0452,Göygöl Kafe 452,Bakı,Xidmət,Partner,8/23/2026,4,126
+C0453,Turan Qida 453,Sumqayıt,Pərakəndə,Organic,8/27/2026,16,47
+C0454,Qız Qalası Market 454,Bakı,HoReCa,Partner,9/1/2026,13,162
+C0455,Turan Boutique 455,Bakı,Pərakəndə,Organic,9/2/2026,41,36
+C0456,Abşeron Aptek 456,Sumqayıt,HoReCa,Partner,9/2/2026,7,126
+C0457,Savalan Boutique 457,Sumqayıt,Pərakəndə,Paid Ads,9/3/2026,14,363
+C0458,Zəfər Klinika 458,Bakı,Səhiyyə,Partner,9/3/2026,1,146
+C0459,Araz Boutique 459,gəncə ,Pərakəndə,Partner,9/3/2026,19,106
+C0460,Kəpəz Servis 460,baki ,Xidmət,Paid Ads,9/3/2026,1,324
+C0461,Turan Qida 461,Bakı,Pərakəndə,Organic,9/5/2026,12,39
+C0462,Abşeron Qida 462,Bakı,,Referral,9/7/2026,2,53
+C0463,Zəfər Klinika 463,Sumqayıt,İstehsal,Referral,9/7/2026,41,61
+C0464,Qız Qalası Auto 464,Şəki,HoReCa,Organic,9/7/2026,3,41
+C0465,Xəzər Auto 465,Bakı,HoReCa,Paid Ads,9/8/2026,1,223
+C0466,Turan Auto 466,Bakı,Səhiyyə,Paid Ads,9/11/2026,19,297
+C0467,Xəzər Klinika 467,sumqayıt ,HoReCa,Paid Ads,9/11/2026,50,178
+C0468,Nar Trade 468,Bakı,HoReCa,Paid Ads,9/12/2026,1,197
+C0469,Nar Market 469,Sumqayıt,Səhiyyə,Paid Ads,9/14/2026,55,198
+C0470,Kəpəz Tekstil 470,Bakı,Xidmət,Paid Ads,9/15/2026,4,183
+C0471,Ceyran Market 471,sumqayıt ,HoReCa,Paid Ads,9/16/2026,57,273
+C0472,Nizami Tekstil 472,Bakı,Xidmət,Paid Ads,9/18/2026,44,230
+C0473,Günəş Studio 473,Bakı,Xidmət,Paid Ads,9/19/2026,7,319
+C0474,Nizami Kafe 474,BAKI,Səhiyyə,Paid Ads,9/22/2026,14,237
+C0475,Kəpəz Tekstil 475,Bakı,Pərakəndə,Paid Ads,9/23/2026,3,268
+C0476,Nar Auto 476,Mingəçevir,HoReCa,Organic,9/23/2026,3,38
+C0477,Turan Studio 477,Lənkəran,Pərakəndə,Paid Ads,9/23/2026,58,272
+C0478,Nizami Tekstil 478,Şəki,HoReCa,Paid Ads,9/24/2026,4,265
+C0479,Nar Trade 479,Bakı,Xidmət,Organic,9/25/2026,12,40
+C0480,Xəzər Trade 480,Lənkəran,HoReCa,Referral,9/25/2026,11,60
+C0481,Babək Mebel 481,Şəki,Səhiyyə,Referral,9/25/2026,7,73
+C0482,Göygöl Trade 482,Bakı,HoReCa,Paid Ads,9/25/2026,5,338
+C0483,Kəpəz Aptek 483,Mingəçevir,Səhiyyə,Partner,9/25/2026,2,165
+C0484,Ceyran Market 484,Bakı,HoReCa,Paid Ads,9/26/2026,17,278
+C0485,Abşeron Auto 485,Lənkəran,Səhiyyə,Paid Ads,10/2/2026,43,244
+C0486,Göygöl Qida 486,Sumqayıt,Pərakəndə,Organic,10/4/2026,4,29
+C0487,İpək Mebel 487,Sumqayıt,HoReCa,Paid Ads,10/4/2026,1,180
+C0488,Xəzər Kafe 488,Lənkəran,Pərakəndə,Paid Ads,10/5/2026,4,211
+C0489,Qız Qalası Auto 489,Bakı,Səhiyyə,Referral,10/7/2026,1,49
+C0490,Günəş Market 490,Bakı,HoReCa,Paid Ads,10/7/2026,6,309
+C0491,Günəş Studio 491,Bakı,Pərakəndə,Partner,10/8/2026,5,128
+C0492,Zəfər Studio 492,Bakı,HoReCa,Paid Ads,10/9/2026,7,269
+C0493,Qobu Boutique 493,Bakı,Xidmət,Paid Ads,10/10/2026,1,216
+C0494,Araz Tekstil 494,Bakı,Pərakəndə,Paid Ads,10/10/2026,3,301
+C0495,Nar Aptek 495,baki ,HoReCa,Paid Ads,10/11/2026,7,318
+C0496,Dəniz Trade 496,Şəki,Xidmət,Paid Ads,10/12/2026,2,262
+C0497,Günəş Aptek 497,Bakı,İstehsal,Referral,10/12/2026,12,47
+C0498,Günəş Tekstil 498,Gəncə,İstehsal,Paid Ads,10/13/2026,8,170
+C0499,Günəş Klinika 499,Bakı,Pərakəndə,Organic,10/13/2026,5,35
+C0500,Turan Auto 500,Şəki,Pərakəndə,Paid Ads,10/14/2026,13,210
+C0501,Göygöl Klinika 501,Gəncə,,Paid Ads,10/14/2026,7,266
+C0502,Göygöl Kafe 502,Bakı,İstehsal,Paid Ads,10/15/2026,35,355
+C0503,Ceyran Trade 503,Bakı,Pərakəndə,Paid Ads,10/17/2026,15,269
+C0504,Turan Trade 504,Şəki,Pərakəndə,Paid Ads,10/17/2026,4,157
+C0505,Alov Trade 505,Baku,Xidmət,Referral,10/18/2026,10,61
+C0506,Xəzər Studio 506,Bakı,Pərakəndə,Paid Ads,10/19/2026,3,269
+C0507,Qobu Klinika 507,Gence,Pərakəndə,Paid Ads,10/20/2026,3,386
+C0508,Turan Servis 508,Sumqayıt,Pərakəndə,Paid Ads,10/22/2026,4,238
+C0509,Zəfər Trade 509,Sumqayıt,Pərakəndə,Paid Ads,10/22/2026,4,227
+C0510,Qız Qalası Qida 510,baki ,Pərakəndə,Paid Ads,10/23/2026,6,233
+C0511,Göygöl Klinika 511,baki ,HoReCa,Paid Ads,10/23/2026,8,232
+C0512,Abşeron Klinika 512,Bakı,Xidmət,Paid Ads,10/24/2026,12,246
+C0513,Nar Aptek 513,BAKI,Xidmət,Paid Ads,10/27/2026,3,245

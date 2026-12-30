@@ -1,0 +1,4 @@
+﻿PlanID,PlanName,MonthlyPrice,InfraCostAZN,MaxUsers
+P1,Basic,29,6,3
+P2,Standard,59,11,10
+P3,Premium,119,28,30

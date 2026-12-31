@@ -1,36 +1,43 @@
-// KassaPro | Stage 3A — Calculated Columns
-// Skeleton only. Confirm the imported table/column names and business rules before
-// replacing TODOs with expressions. Do not add unverified bands, thresholds, or labels.
+// ============================================================================
+// KassaPro Case Study - Calculated Columns
+// ============================================================================
 
-// Customer segmentation (for example, by employee count)
-// TODO: Confirm the source field and approved segment boundaries and labels.
-// Customer Segment =
-//     SWITCH (
-//         TRUE (),
-//         <verified condition using the source field>, <approved segment label>,
-//         <verified condition using the source field>, <approved segment label>,
-//         <approved fallback label>
-//     )
+// Table: Support_Tickets
+// Purpose: Maps each support ticket to the customer's most recent active/prior
+//          plan as of CreatedDate (as-of / point-in-time attribution).
+PlanID =
+VAR Son =
+    TOPN (
+        1,
+        FILTER (
+            Payments,
+            Payments[CustomerID] = Support_Tickets[CustomerID]
+                && Payments[InvoiceDate] <= Support_Tickets[CreatedDate]
+        ),
+        Payments[InvoiceDate], DESC
+    )
+RETURN
+    MAXX ( Son, Payments[PlanID] )
 
-// Optional classification columns
-// TODO: Add a plan or acquisition-channel grouping only if the Stage 3A brief
-// requires it and an approved mapping is available.
-//
-// Discount Flag =
-//     IF ( <verified discount condition>, <approved label>, <approved label> )
-// TODO: Confirm the discount field and the rule for treating zero, blank, or invalid values.
 
-// Payment classification (only if required by the brief)
-// TODO: Confirm source payment statuses and how refunds are represented.
-// Payment Category =
-//     SWITCH (
-//         <verified payment status column>,
-//         <verified paid status>, <approved category>,
-//         <verified failed status>, <approved category>,
-//         <verified refunded status>, <approved category>,
-//         <approved unknown-status handling>
-//     )
+// Table: Customers
+// Purpose: Segments customers into size tiers based on employee count.
+Industries by Nm. Employees =
+SWITCH (
+    TRUE (),
+    Customers[Employees] <= 18, "Kicik",
+    Customers[Employees] <= 38, "Orta",
+    "Boyuk"
+)
 
-// Cohort or reporting-period column
-// TODO: Add only if Stage 3A requires a row-level cohort attribute. Prefer a
-// validated date dimension for report-level period analysis.
+
+// Table: Customers
+// Purpose: Flags customers who have at least one invoice with a 40% discount.
+Campaign =
+IF (
+    COUNTROWS (
+        FILTER ( RELATEDTABLE ( Payments ), Payments[DiscountPct] = 40 )
+    ) > 0,
+    "Hə",
+    "Yox"
+)

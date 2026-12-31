@@ -1,75 +1,170 @@
-// KassaPro | Stage 3B — Measures
-// Skeleton only. Confirm model names, relationships, and Stage 3B requirements before
-// replacing TODOs with DAX. Do not report results until they have been validated.
+// ============================================================================
+// KassaPro Case Study - DAX Measures (_Measures)
+// ============================================================================
 
-// Revenue and customers
-// Paid Revenue =
-//     CALCULATE (
-//         SUM ( <payment amount column> ),
-//         <verified successful-payment filter>
-//     )
-//
-// Active Customers =
-//     CALCULATE (
-//         DISTINCTCOUNT ( <customer key column> ),
-//         <verified successful-payment filter>
-//     )
+// --- Revenue & Growth ---
 
-// Plan economics
-// Infrastructure Cost =
-//     <aggregate the verified infrastructure-cost field at its documented grain>
-//
-// Support Cost =
-//     <aggregate handling hours> * <case-specified cost per hour>
-//
-// Gross Margin =
-//     [Paid Revenue] - [Infrastructure Cost] - [Support Cost]
-//
-// Gross Margin % =
-//     DIVIDE ( [Gross Margin], [Paid Revenue] )
-//
-// Customer Acquisition Cost =
-//     <aggregate the verified one-time CAC field at its documented grain>
+Total Revenue from Act. Customers =
+SUMX (
+    FILTER ( Payments, Payments[Status] = "Paid" ),
+    Payments[Amount]
+)
 
-// Filter-context analysis
-// Revenue Share =
-//     DIVIDE (
-//         [Paid Revenue],
-//         CALCULATE ( [Paid Revenue], ALL ( <dimension column or table> ) )
-//     )
-//
-// Selected Revenue Share =
-//     DIVIDE (
-//         [Paid Revenue],
-//         CALCULATE ( [Paid Revenue], ALLSELECTED ( <dimension column or table> ) )
-//     )
+Total Revenue from Act. customers YTD e.g 2026 =
+TOTALYTD (
+    [Total Revenue from Act. Customers],
+    'Date'[Date]
+)
 
-// Support quality
-// Average CSAT =
-//     AVERAGE ( <verified CSAT column> )
+Previous Months Total Revenue from Act. Customers =
+CALCULATE (
+    [Total Revenue from Act. Customers],
+    DATEADD ( 'Date'[Date], -1, MONTH )
+)
 
-// Time-based analysis
-// Revenue MoM =
-//     <compare [Paid Revenue] with its prior-month value using the validated date table>
-//
-// Revenue YoY =
-//     <compare [Paid Revenue] with its prior-year value using the validated date table>
-//
-// Revenue YTD =
-//     <calculate [Paid Revenue] year to date using the validated date table>
-//
-// Monthly Churn =
-//     <calculate churn using the approved customer and monthly activity definitions>
-//
-// Revenue Bridge =
-//     <decompose the change in revenue using approved business categories and periods>
-//
-// Cohort Retention =
-//     <compare active customers by validated signup cohort and reporting period>
-//
-// TODO: Validate date-table marking, active relationships, filter context, and
-// reporting-period behavior before implementing these measures.
+Total Revenue PY from Act. Customers =
+VAR SonTarix =
+    CALCULATE ( MAX ( Payments[InvoiceDate] ), REMOVEFILTERS () )
+VAR Tarixler =
+    FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= SonTarix )
+RETURN
+    CALCULATE (
+        [Total Revenue from Act. Customers],
+        SAMEPERIODLASTYEAR ( Tarixler )
+    )
 
-// Hypothesis analysis
-// TODO: Add measures and comparisons needed for H1-H4 after validating the source
-// data, model grain, and approved analysis definitions.
+Total Revenue Mom % =
+DIVIDE (
+    [Total Revenue from Act. Customers] - [Previous Months Total Revenue from Act. Customers],
+    [Previous Months Total Revenue from Act. Customers]
+)
+
+Revenue YoY % =
+DIVIDE (
+    [Total Revenue from Act. Customers] - [Total Revenue PY from Act. Customers],
+    [Total Revenue PY from Act. Customers]
+)
+
+Avg. Revenue from Act. Customer =
+DIVIDE (
+    [Total Revenue from Act. Customers],
+    [Nm. Active Customers]
+)
+
+Channel Share of All Revenue % =
+DIVIDE (
+    [Total Revenue from Act. Customers],
+    CALCULATE (
+        [Total Revenue from Act. Customers],
+        ALL ( Customers[AcquisitionChannel] )
+    )
+)
+
+Channel Share of Selected Revenue % =
+DIVIDE (
+    [Total Revenue from Act. Customers],
+    CALCULATE (
+        [Total Revenue from Act. Customers],
+        ALLSELECTED ( Customers[AcquisitionChannel] )
+    )
+)
+
+Umumi Gelir Card =
+FORMAT ( [Total Revenue from Act. Customers], "#,0.00" ) & " ₼"
+
+
+// --- Costs & Profitability ---
+
+Infra Cost =
+SUMX (
+    FILTER ( Payments, Payments[Status] = "Paid" ),
+    RELATED ( Plans[InfraCostAZN] )
+)
+
+Support Cost =
+SUMX (
+    Support_Tickets,
+    Support_Tickets[HandlingHours] * 18
+)
+
+Support Cost by Plan =
+CALCULATE (
+    [Support Cost],
+    TREATAS ( VALUES ( Plans[PlanID] ), Support_Tickets[PlanID] )
+)
+
+Gross Margin =
+[Total Revenue from Act. Customers] - [Infra Cost] - [Support Cost]
+
+Gross Margin % =
+DIVIDE (
+    [Gross Margin],
+    [Total Revenue from Act. Customers]
+)
+
+Margin by Plan =
+[Total Revenue from Act. Customers] - [Infra Cost] - [Support Cost by Plan]
+
+Margin % by Plan =
+DIVIDE (
+    [Margin by Plan],
+    [Total Revenue from Act. Customers]
+)
+
+Margin / CAC =
+DIVIDE (
+    [Gross Margin],
+    SUM ( Customers[AcquisitionCostAZN] )
+)
+
+
+// --- Customers & Support ---
+
+Nm. Active Customers =
+CALCULATE (
+    DISTINCTCOUNT ( Payments[CustomerID] ),
+    Payments[Status] = "Paid"
+)
+
+Churn % =
+VAR Hamisi = COUNTROWS ( Customers )
+VAR Aktiv =
+    CALCULATE (
+        [Nm. Active Customers],
+        REMOVEFILTERS ( 'Date' ),
+        Payments[InvoiceDate] >= DATE ( 2026, 10, 1 )
+    )
+RETURN
+    DIVIDE ( Hamisi - Aktiv, Hamisi )
+
+Avg Resolution Days =
+AVERAGEX (
+    FILTER (
+        Support_Tickets,
+        NOT ISBLANK ( Support_Tickets[ClosedDate] )
+            && Support_Tickets[ClosedDate] >= Support_Tickets[CreatedDate]
+    ),
+    DATEDIFF ( Support_Tickets[CreatedDate], Support_Tickets[ClosedDate], DAY )
+)
+
+CSAT Response Rate =
+DIVIDE (
+    COUNT ( Support_Tickets[CSAT] ),
+    COUNTROWS ( Support_Tickets )
+)
+
+
+// --- Conditional Formatting ---
+
+Kanal Rengi =
+VAR Maks =
+    MAXX (
+        ALLSELECTED ( Customers[AcquisitionChannel] ),
+        [Total Revenue from Act. Customers]
+    )
+RETURN
+    IF (
+        [Total Revenue from Act. Customers] = Maks,
+        "#D64550",
+        "#BFBFBF"
+    )

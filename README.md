@@ -3,7 +3,6 @@
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge&logo=checkmarx&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-blue?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-ETL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ## Status
 **Completed.** Source data profiling, Power Query transformations,data modeling, DAX implementation (calculated columns and measures), hypothesis testing (H1–H4), and the final Power BI report are completed and documented.
